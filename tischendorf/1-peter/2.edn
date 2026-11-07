@@ -1,0 +1,458 @@
+{:lang :om,
+ :book :1-peter,
+ :chapter 2,
+ :source
+ "Tischendorf 8th ed. (1869), MorphGNT word-per-line transcription v1.4 — one gloss per token",
+ :model "glm-5.3",
+ :runs
+ {"2026-10-10T18:48:31.672440508Z"
+  {:model "glm-5.3",
+   :prompt-version "2026-10-10.7",
+   :validator-version "2026-10-10.5",
+   :source-fingerprint
+   "605161da0802634b9f586478d7f54a1ad219d79f2cfdf5aea6e84d6df8b2864a"}},
+ :receipts
+ {1 "2026-10-10T18:48:31.672440508Z",
+  2 "2026-10-10T18:48:31.672440508Z",
+  3 "2026-10-10T18:48:31.672440508Z",
+  4 "2026-10-10T18:48:31.672440508Z",
+  5 "2026-10-10T18:48:31.672440508Z",
+  6 "2026-10-10T18:48:31.672440508Z",
+  7 "2026-10-10T18:48:31.672440508Z",
+  8 "2026-10-10T18:48:31.672440508Z",
+  9 "2026-10-10T18:48:31.672440508Z",
+  10 "2026-10-10T18:48:31.672440508Z",
+  11 "2026-10-10T18:48:31.672440508Z",
+  12 "2026-10-10T18:48:31.672440508Z",
+  13 "2026-10-10T18:48:31.672440508Z",
+  14 "2026-10-10T18:48:31.672440508Z",
+  15 "2026-10-10T18:48:31.672440508Z",
+  16 "2026-10-10T18:48:31.672440508Z",
+  17 "2026-10-10T18:48:31.672440508Z",
+  18 "2026-10-10T18:48:31.672440508Z",
+  19 "2026-10-10T18:48:31.672440508Z",
+  20 "2026-10-10T18:48:31.672440508Z",
+  21 "2026-10-10T18:48:31.672440508Z",
+  22 "2026-10-10T18:48:31.672440508Z",
+  23 "2026-10-10T18:48:31.672440508Z",
+  24 "2026-10-10T18:48:31.672440508Z",
+  25 "2026-10-10T18:48:31.672440508Z"},
+ :state :generated,
+ :verses
+ {1
+  [["Ἀποθέμενοι" "dhiifannee"]
+   ["οὖν" "kanaaf"]
+   ["πᾶσαν" "gara biraatti"]
+   ["κακίαν" "hamtuu"]
+   ["καὶ" "fi"]
+   ["πάντα" "hunda"]
+   ["δόλον" "maldhanga"]
+   ["καὶ" "fi"]
+   ["ὑποκρίσεις" "molaa-dhugaa hin taane"]
+   ["καὶ" "fi"]
+   ["φθόνους" "faallaa-kibsuma"]
+   ["καὶ" "fi"]
+   ["πάσας" "hunda"]
+   ["καταλαλιάς," "bishaan-maqaa"]],
+  2
+  [["ὡς" "akka"]
+   ["ἀρτιγέννητα" "yeroo dhiyoo xiqqaa dhalatanii"]
+   ["βρέφη" "daa'immanii"]
+   ["τὸ" "[art.]"]
+   ["λογικὸν" "samma"]
+   ["ἄδολον" "dogoggora hin qabne"]
+   ["γάλα" "aannan"]
+   ["ἐπιποθήσατε," "dheeffachaa jiraachaa"]
+   ["ἵνα" "akkasumas akka"]
+   ["ἐν" "keessatti"]
+   ["αὐτῷ" "isa keessatti"]
+   ["αὐξηθῆτε" "guddiftattan"]
+   ["εἰς" "gara"]
+   ["σωτηρίαν," "barbaachisummaa"]],
+  3
+  [["εἰ" "yoo"]
+   ["ἐγεύσασθε" "dheekkattan"]
+   ["ὅτι" "sababa"]
+   ["χρηστὸς" "toora"]
+   ["ὁ" "[art.]"]
+   ["κύριος." "Gooftaa"]],
+  4
+  [["πρὸς" "gara"]
+   ["ὃν" "Inni isa"]
+   ["προσερχόμενοι," "dhiyaachaa jiraachaa"]
+   ["λίθον" "dhanga"]
+   ["ζῶντα," "jiru"]
+   ["ὑπὸ" "jalatti"]
+   ["ἀνθρώπων" "namootaa"]
+   ["μὲν" "dugda"]
+   ["ἀποδεδοκιμασμένον" "didame"]
+   ["παρὰ" "bira"]
+   ["δὲ" "garuu"]
+   ["θεῷ" "Waaqayyo"]
+   ["ἐκλεκτὸν" "filatame"]
+   ["ἔντιμον," "ulfaadha"]],
+  5
+  [["καὶ" "akkasumas"]
+   ["αὐτοὶ" "isinis"]
+   ["ὡς" "akka"]
+   ["λίθοι" "dhangaggeetti"]
+   ["ζῶντες" "jiraniitti"]
+   ["οἰκοδομεῖσθε" "ijaarramtan"]
+   ["οἶκος" "mana"]
+   ["πνευματικὸς" "lallabaa"]
+   ["εἰς" "gara"]
+   ["ἱεράτευμα" "qopheenyi-waaqayyee"]
+   ["ἅγιον," "qulqulluu"]
+   ["ἀνενέγκαι" "ol baafachuuf"]
+   ["πνευματικὰς" "lallaboo"]
+   ["θυσίας" "gulummata"]
+   ["εὐπροσδέκτους" "fudhatama qabu"]
+   ["θεῷ" "Waaqayyoo"]
+   ["διὰ" "rra"]
+   ["Ἰησοῦ" "Yesus"]
+   ["Χριστοῦ." "Kiristoos"]],
+  6
+  [["διότι" "akkuma"]
+   ["περιέχει" "of kessatti qaba"]
+   ["ἐν" "keessatti"]
+   ["γραφῇ," "barreeffama"]
+   ["ἰδοὺ" "kunal"]
+   ["τίθημι" "nan dhaaba"]
+   ["ἐν" "keessatti"]
+   ["Σιὼν" "Siyoona"]
+   ["λίθον" "dhanga"]
+   ["ἀκρογωνιαῖον" "dhumarratti-angulaa"]
+   ["ἐκλεκτὸν" "filatame"]
+   ["ἔντιμον," "ulfaadha"]
+   ["καὶ" "akkasumas"]
+   ["ὁ" "[art.]"]
+   ["πιστεύων" "amanu"]
+   ["ἐπ'" "irra"]
+   ["αὐτῷ" "isa irratti"]
+   ["οὐ" "hin"]
+   ["μὴ" "hin"]
+   ["καταισχυνθῇ." "in nit-eebisamuu"]],
+  7
+  [["ὑμῖν" "isiniif"]
+   ["οὖν" "kanaaf"]
+   ["ἡ" "[art.]"]
+   ["τιμὴ" "ulfaanna"]
+   ["τοῖς" "[art.]"]
+   ["πιστεύουσιν·" "amanan"]
+   ["ἀπιστοῦσιν" "amananillee"]
+   ["δὲ" "garuu"]
+   ["λίθον" "dhanga"]
+   ["ὃν" "isa"]
+   ["ἀπεδοκίμασαν" "didan"]
+   ["οἱ" "[art.]"]
+   ["οἰκοδομοῦντες" "ijaarraan"]
+   ["οὗτος" "kunu"]
+   ["ἐγενήθη" "ta'e"]
+   ["εἰς" "gara"]
+   ["κεφαλὴν" "mataa"]
+   ["γωνίας" "angulaa"]
+   ["καὶ" "akkasumas"]
+   ["λίθος" "dhanga"]
+   ["προσκόμματος" "rukuta"]
+   ["καὶ" "akkasumas"]
+   ["πέτρα" "olka'i-dhalluu"]
+   ["σκανδάλου," "kufannaa"]],
+  8
+  [["οἳ" "isaan"]
+   ["προσκόπτουσιν" "rukutuu"]
+   ["τῷ" "[art.]"]
+   ["λόγῳ" "jecha"]
+   ["ἀπειθοῦντες," "ajajummaa didanii"]
+   ["εἰς" "gara"]
+   ["ὃ" "waan"]
+   ["καὶ" "akkasumas"]
+   ["ἐτέθησαν." "dhiifaman"]],
+  9
+  [["ὑμεῖς" "isin garuu"]
+   ["δὲ" "garuu"]
+   ["γένος" "sanyii"]
+   ["ἐκλεκτόν," "filatame"]
+   ["βασίλειον" "mootummaa-qabeessa"]
+   ["ἱεράτευμα," "qopheenyi-waaqayyee"]
+   ["ἔθνος" "sabaa"]
+   ["ἅγιον," "qulqulluu"]
+   ["λαὸς" "biyya-keessaa"]
+   ["εἰς" "gara"]
+   ["περιποίησιν," "argachuu"]
+   ["ὅπως" "akka"]
+   ["τὰς" "[art.]"]
+   ["ἀρετὰς" "cimina gaarii"]
+   ["ἐξαγγείλητε" "isiniin himattan"]
+   ["τοῦ" "[art.]"]
+   ["ἐκ" "rra"]
+   ["σκότους" "dukkana"]
+   ["ὑμᾶς" "isin"]
+   ["καλέσαντος" "waamuu"]
+   ["εἰς" "gara"]
+   ["τὸ" "[art.]"]
+   ["θαυμαστὸν" "dinqisiifamaa"]
+   ["αὐτοῦ" "Isaa"]
+   ["φῶς·" "ifaa"]],
+  10
+  [["οἵ" "isaan"]
+   ["ποτε" "yeroo darbee"]
+   ["οὐ" "miti"]
+   ["λαὸς" "saba"]
+   ["νῦν" "amma"]
+   ["δὲ" "garuu"]
+   ["λαὸς" "saba"]
+   ["θεοῦ," "Waaqayyo"]
+   ["οἱ" "[art.]"]
+   ["οὐκ" "miti"]
+   ["ἠλεημένοι" "rahmata argatanii"]
+   ["νῦν" "amma"]
+   ["δὲ" "garuu"]
+   ["ἐλεηθέντες." "rahmata argatan"]],
+  11
+  [["Ἀγαπητοί," "Kan jaalataman"]
+   ["παρακαλῶ" "gorsi"]
+   ["ὡς" "akka"]
+   ["παροίκους" "aliin jiraatan"]
+   ["καὶ" "fi"]
+   ["παρεπιδήμους" "sooressota"]
+   ["ἀπέχεσθαι" "of-qusatanii haatan"]
+   ["τῶν" "[art.]"]
+   ["σαρκικῶν" "qaama"]
+   ["ἐπιθυμιῶν," "hawwii"]
+   ["αἵτινες" "sun"]
+   ["στρατεύονται" "warra xooggatan"]
+   ["κατὰ" "giddugaleessa"]
+   ["τῆς" "[art.]"]
+   ["ψυχῆς," "lubbuu"]],
+  12
+  [["τὴν" "[art.]"]
+   ["ἀναστροφὴν" "qarsummaa"]
+   ["ὑμῶν" "keessan"]
+   ["ἐν" "keessa"]
+   ["τοῖς" "[art.]"]
+   ["ἔθνεσιν" "saboota"]
+   ["ἔχοντες" "qabaatanii"]
+   ["καλήν," "gaarii"]
+   ["ἵνα" "akka"]
+   ["ἐν" "keessa"]
+   ["ᾧ" "sun"]
+   ["καταλαλοῦσιν" "ishee hayyamu"]
+   ["ὑμῶν" "keessan"]
+   ["ὡς" "akka"]
+   ["κακοποιῶν," "hojjataa hamtuu"]
+   ["ἐκ" "irraa"]
+   ["τῶν" "[art.]"]
+   ["καλῶν" "gaarii"]
+   ["ἔργων" "hojii"]
+   ["ἐποπτεύοντες" "argisee ilaalan"]
+   ["δοξάσωσιν" "ulfaatissan"]
+   ["τὸν" "[art.]"]
+   ["θεὸν" "Waaqayyo"]
+   ["ἐν" "keessa"]
+   ["ἡμέρᾳ" "guyyaa"]
+   ["ἐπισκοπῆς." "ilaalcha"]],
+  13
+  [["Ὑποτάγητε" "Ajajamtaa"]
+   ["πάσῃ" "hunda"]
+   ["ἀνθρωπίνῃ" "namoomaa"]
+   ["κτίσει" "uumama"]
+   ["διὰ" "Sababa"]
+   ["τὸν" "[art.]"]
+   ["κύριον," "Gooftaa"]
+   ["εἴτε" "yoo"]
+   ["βασιλεῖ" "mootii"]
+   ["ὡς" "akka"]
+   ["ὑπερέχοντι," "ol-kaawwaa"]],
+  14
+  [["εἴτε" "yoo"]
+   ["ἡγεμόσιν" "bulsitota"]
+   ["ὡς" "akka"]
+   ["δι'" "Sababa"]
+   ["αὐτοῦ" "isaa"]
+   ["πεμπομένοις" "ergamaniif"]
+   ["εἰς" "gara"]
+   ["ἐκδίκησιν" "deebii"]
+   ["κακοποιῶν," "hojjataa hamtuu"]
+   ["ἔπαινον" "faarfannaa"]
+   ["δὲ" "garuu"]
+   ["ἀγαθοποιῶν·" "hojjataa tola"]],
+  15
+  [["ὅτι" "sababiin"]
+   ["οὕτως" "akkas"]
+   ["ἐστὶν" "ta'a"]
+   ["τὸ" "[art.]"]
+   ["θέλημα" "fedhii"]
+   ["τοῦ" "[art.]"]
+   ["θεοῦ," "Waaqayyo"]
+   ["ἀγαθοποιοῦντας" "tolaa hojjachuu"]
+   ["φιμοῦν" "afran"]
+   ["τὴν" "[art.]"]
+   ["τῶν" "[art.]"]
+   ["ἀφρόνων" "sababoora"]
+   ["ἀνθρώπων" "namootaa"]
+   ["ἀγνωσίαν·" "beekumsa malee"]],
+  16
+  [["ὡς" "akka"]
+   ["ἐλεύθεροι," "bilisota"]
+   ["καὶ" "fi"]
+   ["μὴ" "hin"]
+   ["ὡς" "akka"]
+   ["ἐπικάλυμμα" "dhoorkessa"]
+   ["ἔχοντες" "qabaatanii"]
+   ["τῆς" "[art.]"]
+   ["κακίας" "hamtuu"]
+   ["τὴν" "[art.]"]
+   ["ἐλευθερίαν," "bilisummaa"]
+   ["ἀλλ'" "garuu"]
+   ["ὡς" "akka"]
+   ["θεοῦ" "Waaqayyo"]
+   ["δοῦλοι." "gabbaramtoota"]],
+  17
+  [["πάντας" "Hunda"]
+   ["τιμήσατε," "ulfaatissa"]
+   ["τὴν" "[art.]"]
+   ["ἀδελφότητα" "obboleeyyanii"]
+   ["ἀγαπᾶτε," "jaalattaa"]
+   ["τὸν" "[art.]"]
+   ["θεὸν" "Waaqayyo"]
+   ["φοβεῖσθε," "sodattaa"]
+   ["τὸν" "[art.]"]
+   ["βασιλέα" "mootii"]
+   ["τιμᾶτε." "ulfaattaa"]],
+  18
+  [["Οἱ" "[art.]"]
+   ["οἰκέται" "gatiiraa mana"]
+   ["ὑποτασσόμενοι" "ajajamanii"]
+   ["ἐν" "keessa"]
+   ["παντὶ" "hunda"]
+   ["φόβῳ" "sodaa"]
+   ["τοῖς" "[art.]"]
+   ["δεσπόταις," "abbaa dhuunfaa"]
+   ["οὐ" "hin"]
+   ["μόνον" "qofa"]
+   ["τοῖς" "[art.]"]
+   ["ἀγαθοῖς" "gaarii"]
+   ["καὶ" "fi"]
+   ["ἐπιεικέσιν" "dhiphattuu"]
+   ["ἀλλὰ" "garuu"]
+   ["καὶ" "fi"]
+   ["τοῖς" "[art.]"]
+   ["σκολιοῖς." "daangaa bahu"]],
+  19
+  [["τοῦτο" "kunu"]
+   ["γὰρ" "sababiin"]
+   ["χάρις" "tolaa"]
+   ["εἰ" "yoo"]
+   ["διὰ" "Sababa"]
+   ["συνείδησιν" "amantii"]
+   ["θεοῦ" "Waaqayyo"]
+   ["ὑποφέρει" "dhukkuba"]
+   ["τις" "namni tokko"]
+   ["λύπας" "gadda"]
+   ["πάσχων" "rakkate"]
+   ["ἀδίκως." "moleeyyaadhaan"]],
+  20
+  [["ποῖον" "kamtuu"]
+   ["γὰρ" "sababa"]
+   ["κλέος" "faarfama"]
+   ["εἰ" "yoo"]
+   ["ἁμαρτάνοντες" "balleessaa jiraa"]
+   ["καὶ" "ii"]
+   ["κολαφιζόμενοι" "miillaan rukutamaa"]
+   ["ὑπομενεῖτε;" "gad-fageenyaan dingataniitu jirtu"]
+   ["ἀλλ'" "garuu"]
+   ["εἰ" "yoo"]
+   ["ἀγαθοποιοῦντες" "tola hojjachaa jiraa"]
+   ["καὶ" "ii"]
+   ["πάσχοντες" "dhiphattaa jiraa"]
+   ["ὑπομενεῖτε," "gad-fageenyaan dingataniitu jirtu"]
+   ["τοῦτο" "kunu"]
+   ["χάρις" "tola"]
+   ["παρὰ" "wadatti"]
+   ["θεῷ." "Waaqayyof"]],
+  21
+  [["εἰς" "itti"]
+   ["τοῦτο" "kana"]
+   ["γὰρ" "sababa"]
+   ["ἐκλήθητε," "waamamtaniitu"]
+   ["ὅτι" "sababa"]
+   ["καὶ" "ii"]
+   ["Χριστὸς" "Kiristoos"]
+   ["ἔπαθεν" "dhiphateera"]
+   ["ὑπὲρ" "fayyaduu"]
+   ["ὑμῶν," "keessan"]
+   ["ὑμῖν" "isiniif"]
+   ["ὑπολιμπάνων" "dhiisaa jiruun"]
+   ["ὑπογραμμὸν" "bifa fakkeessaa"]
+   ["ἵνα" "akka"]
+   ["ἐπακολουθήσητε" "hordoffaniitan"]
+   ["τοῖς" "[art.]"]
+   ["ἴχνεσιν" "miilla"]
+   ["αὐτοῦ·" "isa"]],
+  22
+  [["ὃς" "Inni"]
+   ["ἁμαρτίαν" "balleessuma"]
+   ["οὐκ" "hin"]
+   ["ἐποίησεν" "hojjetus"]
+   ["οὐδὲ" "hin"]
+   ["εὑρέθη" "argame"]
+   ["δόλος" "mokkorata"]
+   ["ἐν" "keessatti"]
+   ["τῷ" "[art.]"]
+   ["στόματι" "afaan"]
+   ["αὐτοῦ·" "isa"]],
+  23
+  [["ὃς" "Inni"]
+   ["λοιδορούμενος" "somalaa jiraa"]
+   ["οὐκ" "hin"]
+   ["ἀντελοιδόρει," "deebisee somale"]
+   ["πάσχων" "dhiphataa"]
+   ["οὐκ" "hin"]
+   ["ἠπείλει," "aaddeessine"]
+   ["παρεδίδου" "hundaasaa kenneera"]
+   ["δὲ" "garuu"]
+   ["τῷ" "[art.]"]
+   ["κρίνοντι" "murtii godhaa"]
+   ["δικαίως·" "sirriudhaan"]],
+  24
+  [["ὃς" "Inni"]
+   ["τὰς" "[art.]"]
+   ["ἁμαρτίας" "balleessotota"]
+   ["ἡμῶν" "keeyyuu"]
+   ["αὐτὸς" "Inni ofii isaa"]
+   ["ἀνήνεγκεν" "ol baaseera"]
+   ["ἐν" "keessatti"]
+   ["τῷ" "[art.]"]
+   ["σώματι" "qaama"]
+   ["αὐτοῦ" "isa"]
+   ["ἐπὶ" "irra"]
+   ["τὸ" "[art.]"]
+   ["ξύλον," "muka"]
+   ["ἵνα" "akka"]
+   ["ταῖς" "[art.]"]
+   ["ἁμαρτίαις" "balleessotota"]
+   ["ἀπογενόμενοι" "balleeffatinee"]
+   ["τῇ" "[art.]"]
+   ["δικαιοσύνῃ" "sirrummaa"]
+   ["ζήσωμεν·" "jiraannu"]
+   ["οὗ" "Inni"]
+   ["τῷ" "[art.]"]
+   ["μώλωπι" "dhiiga madaa"]
+   ["ἰάθητε." "fayyamtaniitu jirtu"]],
+  25
+  [["ἦτε" "taniitu jirtan"]
+   ["γὰρ" "sababa"]
+   ["ὡς" "akka"]
+   ["πρόβατα" "hoolota"]
+   ["πλανώμενοι," "jijjiiramaa jiraa"]
+   ["ἀλλ'" "garuu"]
+   ["ἐπεστράφητε" "deebi'taniitu jirtu"]
+   ["νῦν" "amma"]
+   ["ἐπὶ" "gara"]
+   ["τὸν" "[art.]"]
+   ["ποιμένα" "hojjeta hoolota"]
+   ["καὶ" "ii"]
+   ["ἐπίσκοπον" "hogganaa"]
+   ["τῶν" "[art.]"]
+   ["ψυχῶν" "saba"]
+   ["ὑμῶν." "keessan"]]}}

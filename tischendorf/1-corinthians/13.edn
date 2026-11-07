@@ -1,0 +1,239 @@
+{:lang :om,
+ :book :1-corinthians,
+ :chapter 13,
+ :source
+ "Tischendorf 8th ed. (1869), MorphGNT word-per-line transcription v1.4 — one gloss per token",
+ :model "glm-5.3",
+ :runs
+ {"2026-10-10T18:48:31.672440508Z"
+  {:model "glm-5.3",
+   :prompt-version "2026-10-10.7",
+   :validator-version "2026-10-10.5",
+   :source-fingerprint
+   "264a139613e3627fb966cf8e63315e239abb6ac0d1fa6edfe715897ba3c8230e"}},
+ :receipts
+ {1 "2026-10-10T18:48:31.672440508Z",
+  2 "2026-10-10T18:48:31.672440508Z",
+  3 "2026-10-10T18:48:31.672440508Z",
+  4 "2026-10-10T18:48:31.672440508Z",
+  5 "2026-10-10T18:48:31.672440508Z",
+  6 "2026-10-10T18:48:31.672440508Z",
+  7 "2026-10-10T18:48:31.672440508Z",
+  8 "2026-10-10T18:48:31.672440508Z",
+  9 "2026-10-10T18:48:31.672440508Z",
+  10 "2026-10-10T18:48:31.672440508Z",
+  11 "2026-10-10T18:48:31.672440508Z",
+  12 "2026-10-10T18:48:31.672440508Z",
+  13 "2026-10-10T18:48:31.672440508Z"},
+ :state :generated,
+ :verses
+ {1
+  [["Ἐὰν" "yoo"]
+   ["ταῖς" "-icha"]
+   ["γλώσσαις" "afaanota"]
+   ["τῶν" "-icha"]
+   ["ἀνθρώπων" "namootaa"]
+   ["λαλῶ" "natti"]
+   ["καὶ" "fi"]
+   ["τῶν" "-icha"]
+   ["ἀγγέλων," "malaa'ikotaa"]
+   ["ἀγάπην" "jaalala"]
+   ["δὲ" "immoo"]
+   ["μὴ" "hin"]
+   ["ἔχω," "qabaadhu"]
+   ["γέγονα" "ta'eera"]
+   ["χαλκὸς" "birtii"]
+   ["ἠχῶν" "sagalee maddisu"]
+   ["ἢ" "yookaan"]
+   ["κύμβαλον" "kimbala"]
+   ["ἀλαλάζον." "rukutu"]],
+  2
+  [["καὶ" "fi"]
+   ["ἐὰν" "yoo"]
+   ["ἔχω" "qabaadhu"]
+   ["προφητείαν" "raajii"]
+   ["καὶ" "fi"]
+   ["εἰδῶ" "beeka"]
+   ["τὰ" "-icha"]
+   ["μυστήρια" "iccitileewwan"]
+   ["πάντα" "hunda"]
+   ["καὶ" "fi"]
+   ["πᾶσαν" "hunda"]
+   ["τὴν" "-icha"]
+   ["γνῶσιν," "beekumsa"]
+   ["καὶ" "fi"]
+   ["ἐὰν" "yoo"]
+   ["ἔχω" "qabaadhu"]
+   ["πᾶσαν" "hunda"]
+   ["τὴν" "-icha"]
+   ["πίστιν" "amantii"]
+   ["ὥστε" "akkasumas"]
+   ["ὄρη" "gaarreen"]
+   ["μεθιστάναι," "sochoosuun"]
+   ["ἀγάπην" "jaalala"]
+   ["δὲ" "immoo"]
+   ["μὴ" "hin"]
+   ["ἔχω," "qabaadhu"]
+   ["οὐθέν" "waan tokkollee"]
+   ["εἰμι." "ta'a"]],
+  3
+  [["καὶ" "fi"]
+   ["ἐὰν" "yoo"]
+   ["ψωμίσω" "soorachiisa"]
+   ["πάντα" "hunda"]
+   ["τὰ" "-icha"]
+   ["ὑπάρχοντά" "qabeenya"]
+   ["μου," "koo"]
+   ["καὶ" "fi"]
+   ["ἐὰν" "yoo"]
+   ["παραδῶ" "kennadhu"]
+   ["τὸ" "-icha"]
+   ["σῶμά" "qaama"]
+   ["μου" "koo"]
+   ["ἵνα" "akka"]
+   ["καυθήσομαι," "bobaadha"]
+   ["ἀγάπην" "jaalala"]
+   ["δὲ" "immoo"]
+   ["μὴ" "hin"]
+   ["ἔχω," "qabaadhu"]
+   ["οὐθὲν" "waan tokkollee"]
+   ["ὠφελοῦμαι." "faayidadha"]],
+  4
+  [["ἡ" "-icha"]
+   ["ἀγάπη" "jaalalli"]
+   ["μακροθυμεῖ," "dheeffata"]
+   ["χρηστεύεται" "tola oolti"]
+   ["ἡ" "-icha"]
+   ["ἀγάπη," "jaalalli"]
+   ["οὐ" "miti"]
+   ["ζηλοῖ," "jibbaata"]
+   ["ἡ" "-icha"]
+   ["ἀγάπη" "jaalalli"]
+   ["οὐ" "miti"]
+   ["περπερεύεται," "of-maddisa"]
+   ["οὐ" "miti"]
+   ["φυσιοῦται," "of-guddisa"]],
+  5
+  [["οὐκ" "miti"]
+   ["ἀσχημονεῖ," "hafari"]
+   ["οὐ" "miti"]
+   ["ζητεῖ" "barbaada"]
+   ["τὰ" "-icha"]
+   ["ἑαυτῆς," "ishee"]
+   ["οὐ" "miti"]
+   ["παροξύνεται," "aareedha"]
+   ["οὐ" "miti"]
+   ["λογίζεται" "herrega"]
+   ["τὸ" "-icha"]
+   ["κακόν," "hamaa"]],
+  6
+  [["οὐ" "miti"]
+   ["χαίρει" "gammata"]
+   ["ἐπὶ" "irratti"]
+   ["τῇ" "-icha"]
+   ["ἀδικίᾳ," "mida'a"]
+   ["συνχαίρει" "waliin gammata"]
+   ["δὲ" "immoo"]
+   ["τῇ" "-icha"]
+   ["ἀληθείᾳ·" "dhugaa"]],
+  7
+  [["πάντα" "hunda"]
+   ["στέγει," "dhageessa"]
+   ["πάντα" "hunda"]
+   ["πιστεύει," "amana"]
+   ["πάντα" "hunda"]
+   ["ἐλπίζει," "kakata"]
+   ["πάντα" "hunda"]
+   ["ὑπομένει." "ituma"]],
+  8
+  [["Ἡ" "-icha"]
+   ["ἀγάπη" "jaalalli"]
+   ["οὐδέποτε" "yeroo tokkollee"]
+   ["πίπτει·" "kufa"]
+   ["εἴτε" "yoo"]
+   ["δὲ" "immoo"]
+   ["προφητεῖαι," "raajilee"]
+   ["καταργηθήσονται·" "hanqisamu"]
+   ["εἴτε" "yoo"]
+   ["γλῶσσαι," "afaanonni"]
+   ["παύσονται·" "dhaabatu"]
+   ["εἴτε" "yoo"]
+   ["γνῶσις," "beekumsi"]
+   ["καταργηθήσεται." "hanqisama"]],
+  9
+  [["ἐκ" "irraa"]
+   ["μέρους" "garaa"]
+   ["γὰρ" "sababaan"]
+   ["γινώσκομεν" "beekna"]
+   ["καὶ" "fi"]
+   ["ἐκ" "irraa"]
+   ["μέρους" "garaa"]
+   ["προφητεύομεν·" "raajina"]],
+  10
+  [["ὅταν" "yeroo"]
+   ["δὲ" "immoo"]
+   ["ἔλθῃ" "dhufu"]
+   ["τὸ" "-icha"]
+   ["τέλειον," "guutaa"]
+   ["τὸ" "-icha"]
+   ["ἐκ" "irraa"]
+   ["μέρους" "garaa"]
+   ["καταργηθήσεται." "hanqisama"]],
+  11
+  [["ὅτε" "yeroo"]
+   ["ἤμην" "ta'a ture"]
+   ["νήπιος," "daa'ima"]
+   ["ἐλάλουν" "dubbadhaa ture"]
+   ["ὡς" "akka"]
+   ["νήπιος," "daa'ima"]
+   ["ἐφρόνουν" "yaadaa ture"]
+   ["ὡς" "akka"]
+   ["νήπιος," "daa'ima"]
+   ["ἐλογιζόμην" "herrega ture"]
+   ["ὡς" "akka"]
+   ["νήπιος·" "daa'ima"]
+   ["ὅτε" "yeroo"]
+   ["γέγονα" "ta'eera"]
+   ["ἀνήρ," "dhiira"]
+   ["κατήργηκα" "haqadheera"]
+   ["τὰ" "[art.]"]
+   ["τοῦ" "[art.]"]
+   ["νηπίου." "daa'ima"]],
+  12
+  [["βλέπομεν" "arginna"]
+   ["γὰρ" "sababaaf"]
+   ["ἄρτι" "amma"]
+   ["δι'" "yeroo"]
+   ["ἐσόπτρου" "baaldii mul'attuu"]
+   ["ἐν" "keessatti"]
+   ["αἰνίγματι," "iccitiin"]
+   ["τότε" "yeroo sana"]
+   ["δὲ" "garuu"]
+   ["πρόσωπον" "fuula"]
+   ["πρὸς" "garuurraa"]
+   ["πρόσωπον·" "fuula"]
+   ["ἄρτι" "amma"]
+   ["γινώσκω" "beeka"]
+   ["ἐκ" "gara biraatiif"]
+   ["μέρους," "badaa tokko"]
+   ["τότε" "yeroo sana"]
+   ["δὲ" "garuu"]
+   ["ἐπιγνώσομαι" "beekuun ada'adaa'a"]
+   ["καθὼς" "akka"]
+   ["καὶ" "akkasumas"]
+   ["ἐπεγνώσθην." "beekameera"]],
+  13
+  [["νυνὶ" "ammasaa"]
+   ["δὲ" "garuu"]
+   ["μένει" "hafu"]
+   ["πίστις," "amantii"]
+   ["ἐλπίς," "kakaddoo"]
+   ["ἀγάπη," "jaalala"]
+   ["τὰ" "[art.]"]
+   ["τρία" "sadden"]
+   ["ταῦτα·" "kunun"]
+   ["μείζων" "guddaa dha"]
+   ["δὲ" "garuu"]
+   ["τούτων" "kannii"]
+   ["ἡ" "[art.]"]
+   ["ἀγάπη." "jaalala"]]}}
